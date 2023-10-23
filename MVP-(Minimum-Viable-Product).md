@@ -16,7 +16,7 @@ Ce MVP en CLI vise à simplifier la gestion des enquêtes pour l'enquêteur Mart
 
 * Delime Thibault
 * De Ryckel Léon
-* Devoye Lilian
+* Devroye Lilian
 
 ## Contraintes
 
