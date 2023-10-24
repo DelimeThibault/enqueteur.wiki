@@ -10,13 +10,16 @@ Simplifier le travail des enquêteurs en fournissant un outil complet qui améli
 Ce projet s'efforce de renforcer la capacité des forces de police à résoudre les enquêtes de manière plus efficace, ce qui peut potentiellement contribuer à une meilleure résolution des affaires criminelles et à une plus grande sécurité pour la société.
 ## 4. Intervenants 
 Le Client est Martin Durant.
+
 Le prestataire, EPHEC-TI, est représenté par De Ryckel Leon, Delime Thibault et Devroye Lilian
 ## 5. Cible/Utilisateurs
 Le programme est destiné a tout le département de la police de Bruxelles, et éventuellement si le programme s'avère efficace, à toute la Belgique 
 ## 6. Demandes fonctionnelles 
 ## 7. Contraintes 
-Le Programme doit être développé en Python et doit être suffisamment ergonomique pour pouvoir être utilisé par tout type de profil
+Le Programme doit être développé en Python et doit être suffisamment ergonomique pour pouvoir être utilisé par tout type de profil.
+
 En plus de ça, les données qui seront manipulées sont sensibles donc il faut les chiffrer.
+
 Pour terminer le programme doit être stocké en local.
 ## 8. Charte Graphique 
 ## 9. Enveloppe budgétaire
