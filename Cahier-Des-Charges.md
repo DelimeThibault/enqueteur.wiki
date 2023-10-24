@@ -9,13 +9,21 @@ Notre projet vise à répondre à une problématique critique au sein des forces
 Simplifier le travail des enquêteurs en fournissant un outil complet qui améliore la gestion des données, l'analyse et la visualisation, tout en permettant de gagner du temps grâce à l'automatisation des tâches administratives.
 Ce projet s'efforce de renforcer la capacité des forces de police à résoudre les enquêtes de manière plus efficace, ce qui peut potentiellement contribuer à une meilleure résolution des affaires criminelles et à une plus grande sécurité pour la société.
 ## 4. Intervenants 
+Le Client est Martin Durant.
+Le prestataire, EPHEC-TI, est représenté par De Ryckel Leon, Delime Thibault et Devroye Lilian
 ## 5. Cible/Utilisateurs
+Le programme est destiné a tout le département de la police de Bruxelles, et éventuellement si le programme s'avère efficace, à toute la Belgique 
 ## 6. Demandes fonctionnelles 
 ## 7. Contraintes 
+Le Programme doit être développé en Python et doit être suffisamment ergonomique pour pouvoir être utilisé par tout type de profil
+En plus de ça, les données qui seront manipulées sont sensibles donc il faut les chiffrer.
+Pour terminer le programme doit être stocké en local.
 ## 8. Charte Graphique 
 ## 9. Enveloppe budgétaire
+10000000000 euros/h
 ## 10. Planification 
+Le projet sera organisés autour de 3 réunions avec le client en fonction de l'avancement du projet afin de démontrer l'état du programme et d'affiner en fonction les demandes du client, ce sur une durée de X_Semaines.
 ## 11. Prototype / MVP 
-cfr https://github.com/DelimeThibault/enqueteur/wiki/MVP-(Minimum-Viable-Product)
+cfr:  https://github.com/DelimeThibault/enqueteur/wiki/MVP-(Minimum-Viable-Product)
 
 
