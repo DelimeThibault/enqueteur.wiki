@@ -21,7 +21,8 @@ Le prestataire, EPHEC-TI, est représenté par De Ryckel Leon, Delime Thibault e
 Le programme est destiné a tout le département de la police de Bruxelles, et éventuellement si le programme s'avère efficace, à toute la Belgique 
 ## 6. Demandes fonctionnelles 
 
-Dashboard:
+**Dashboard:**
+
 -Permettre à Martin de visualiser, créer, gérer et suivre des enquêtes policières.
 L'application doit permettre d'ajouter des informations détaillées sur les enquêtes, y compris les preuves, les suspects, et les lieux associés.
 -Visuellement, tableau de bord avec une fiche pour chaque enquête sur lesquelles on peut cliquer pour voir toutes les informations la concernant ou en ajouter. On veut offrir une vue d'ensemble des enquêtes en cours avec des informations essentielles, comme le statut, la date de début, et la priorité.
@@ -29,27 +30,34 @@ Analyses:
 -Fournir des outils permettant de faire des corrélations entre les enquêtes en cours.
 -Afficher des liens et des relations entre différentes enquêtes.
  
-Encodage des Preuves et des Suspects:
+**Encodage des Preuves et des Suspects:**
+
 -Permettre à Martin d'encoder des preuves, des suspects, et des lieux associés aux enquêtes.
 -Les preuves peuvent inclure des détails tels que l'ADN, les empreintes digitales, etc.
  
-Classification de Preuves:
+**Classification de Preuves:**
+
 -Permettre le suivi et la classification des différentes preuves physiques collectées.
  
-Outils de Recherche:
+**Outils de Recherche:**
+
 -Intégrer une fonction de recherche pour trouver rapidement des informations sur des enquêtes, des suspects ou des preuves.
  
-Graphiques et Liens:
+**Graphiques et Liens:**
+
 -Offrir des fonctionnalités de création de graphiques pour représenter visuellement les liens entre les enquêtes.
 -Créer une frise chronologique des événements liés aux enquêtes.
  
 Localisation des Lieux:
+
 Intégrer une carte pour visualiser et localiser les lieux mentionnés dans les preuves et les enquêtes.
  
-Gestion des Comptes Utilisateurs:
+**Gestion des Comptes Utilisateurs:**
+
 Permettre la création et la gestion de comptes utilisateur 
  
-Interface Utilisateur:
+**Interface Utilisateur:**
+
 Concevoir une interface utilisateur intuitive, avec une esthétique inspirée de l'univers policier ou de Sherlock Holmes.
 
 ## 7. Contraintes 
