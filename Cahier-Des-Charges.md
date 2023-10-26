@@ -21,6 +21,37 @@ Le prestataire, EPHEC-TI, est représenté par De Ryckel Leon, Delime Thibault e
 Le programme est destiné a tout le département de la police de Bruxelles, et éventuellement si le programme s'avère efficace, à toute la Belgique 
 ## 6. Demandes fonctionnelles 
 
+Dashboard:
+-Permettre à Martin de visualiser, créer, gérer et suivre des enquêtes policières.
+L'application doit permettre d'ajouter des informations détaillées sur les enquêtes, y compris les preuves, les suspects, et les lieux associés.
+-Visuellement, tableau de bord avec une fiche pour chaque enquête sur lesquelles on peut cliquer pour voir toutes les informations la concernant ou en ajouter. On veut offrir une vue d'ensemble des enquêtes en cours avec des informations essentielles, comme le statut, la date de début, et la priorité.
+Analyses:
+-Fournir des outils permettant de faire des corrélations entre les enquêtes en cours.
+-Afficher des liens et des relations entre différentes enquêtes.
+ 
+Encodage des Preuves et des Suspects:
+-Permettre à Martin d'encoder des preuves, des suspects, et des lieux associés aux enquêtes.
+-Les preuves peuvent inclure des détails tels que l'ADN, les empreintes digitales, etc.
+ 
+Classification de Preuves:
+-Permettre le suivi et la classification des différentes preuves physiques collectées.
+ 
+Outils de Recherche:
+-Intégrer une fonction de recherche pour trouver rapidement des informations sur des enquêtes, des suspects ou des preuves.
+ 
+Graphiques et Liens:
+-Offrir des fonctionnalités de création de graphiques pour représenter visuellement les liens entre les enquêtes.
+-Créer une frise chronologique des événements liés aux enquêtes.
+ 
+Localisation des Lieux:
+Intégrer une carte pour visualiser et localiser les lieux mentionnés dans les preuves et les enquêtes.
+ 
+Gestion des Comptes Utilisateurs:
+Permettre la création et la gestion de comptes utilisateur 
+ 
+Interface Utilisateur:
+Concevoir une interface utilisateur intuitive, avec une esthétique inspirée de l'univers policier ou de Sherlock Holmes.
+
 ## 7. Contraintes 
 Le Programme doit être développé en Python et doit être suffisamment ergonomique pour pouvoir être utilisé par tout type de profil.
 
@@ -28,8 +59,9 @@ En plus de ça, les données qui seront manipulées sont sensibles donc il faut 
 
 Pour terminer le programme doit être stocké en local.
 ## 8. Charte Graphique 
+Monsieur Durant recherche une interface qui évoque l'univers de Sherlock Holmes, à la fois simple et efficace. Il faut créer une expérience utilisateur immersive tout en garantissant la convivialité et la facilité d'utilisation de l'application. Nous pouvons donc choisir un thème sombre pour l'application, évoquant le mystère associé à Sherlock Holmes.
 ## 9. Enveloppe budgétaire
-10000000000 euros/h
+Gratuit, notre rémunération, c'est "l'expérience".
 ## 10. Planification 
 Le projet sera organisés autour de 3 réunions avec le client en fonction de l'avancement du projet afin de démontrer l'état du programme et d'affiner en fonction les demandes du client, ce sur une durée de X_Semaines.
 ## 11. Prototype / MVP 
