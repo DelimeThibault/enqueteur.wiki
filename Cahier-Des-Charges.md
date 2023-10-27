@@ -18,7 +18,7 @@ Le Client est Martin Durant.
 
 Le prestataire, EPHEC-TI, est représenté par De Ryckel Leon, Delime Thibault et Devroye Lilian
 ## 5. Cible/Utilisateurs
-Le programme est destiné a tout le département de la police de Bruxelles, et éventuellement si le programme s'avère efficace, à toute la Belgique 
+Le programme est destiné à Monsieur Martin, mais il est évidemment au service de tout le département de police de Bruxelles. Si le programme s'avère efficace, il peut éventuellement être déployé pour autres enquêteurs/enquêtrices 
 ## 6. Demandes fonctionnelles 
 
 **Dashboard:**
