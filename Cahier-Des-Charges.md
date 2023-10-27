@@ -71,7 +71,7 @@ Monsieur Durant recherche une interface qui évoque l'univers de Sherlock Holmes
 ## 9. Enveloppe budgétaire
 Gratuit, notre rémunération, c'est "l'expérience".
 ## 10. Planification 
-Le projet sera organisés autour de 3 réunions avec le client en fonction de l'avancement du projet afin de démontrer l'état du programme et d'affiner en fonction les demandes du client, ce sur une durée de X_Semaines.
+Le projet sera organisé autour de 3 réunions avec le client en fonction de l'avancement du projet afin de démontrer l'état du programme et d'affiner, en fonction, les demandes du client, ce sur une durée de X_Semaines.
 ## 11. Prototype / MVP 
 cfr:  https://github.com/DelimeThibault/enqueteur/wiki/MVP-(Minimum-Viable-Product)
 
