@@ -1,6 +1,6 @@
 # Organisation et Fonctionnement
 
-Nous avons décidé de fonctionner ensemble point par point afin que chacun puisse donner son point de vue et donc de pouvoir etre en accord pour chaque partie du projet. Nous pensons etre plutot bien organisé et ne pas etre en retard par rapport à ce qui est prévu. Notre groupe fonctionne par des appels chaque semaine sur Discord. Nous faisons le point pour savoir à quels états d'avancements. Ces appels permettent également à chacun de poser les différentes questions et nous essayons de les résoudre tous ensemble.
+Nous avons décidé de fonctionner ensemble point par point afin que chacun puisse donner son point de vue et donc de pouvoir etre en accord pour chaque partie du projet. Nous pensons etre plutot bien organisé et ne pas etre en retard par rapport à ce qui est prévu. Notre groupe fonctionne par des appels chaque semaine sur Discord. Nous faisons le point pour savoir à quels états d'avancements. Ces appels permettent également à chacun de poser différentes questions et nous essayons de les résoudre tous ensemble.
 
 # Planification
 
