@@ -4,6 +4,8 @@ Nous avons décidé de fonctionner ensemble point par point afin que chacun puis
 
 # Planification
 
+Au niveau de la planification, nous travaillons ensemble point par point sur les différents évaluation du projet dans le tlca.
+
 ### Cahier des charges✅: 
 Nous avons réalisé ensemble le cdc avec succès ce qui nous a permis de comprendre toutes les spécificités du projet et des fonctionnalités que nous allions devoir implémenter dans le code.
 
