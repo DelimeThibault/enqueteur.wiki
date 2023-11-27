@@ -1,0 +1,23 @@
+# Planification
+
+### Cahier des charges✅: 
+Nous avons réalisé ensemble le cdc avec succès ce qui nous a permis de comprendre toutes les spécificités du projet et des fonctionnalités que nous allions devoir implémenter dans le code.
+
+### Implémentation et démo du MVP du projet✅:
+Nous avons réalisé le mvp permettant de créer une enquête, ajouter un suspect avec différentes informations et de lier une enquête avec un suspect. Nous avons par la suite rajouter la fonctionnalité de pouvoir enregistrer ces données dans un fichier afin de garder un historique des ajouts précédents et donc de ne plus repartir de 0 à chaque fois qu'on lance le script.
+
+### Analyse du projet - Diagrammes d'architecture et de classes✅:
+
+### Spécifications de méthodes et de classes
+
+### Projet : Incrément fonctionnel
+
+### Validation du projet avec des tests unitaires
+
+### Mise en production du projet
+
+# Organisation et Fonctionnement
+
+Nous avons décidé de fonctionner ensemble point par point afin que chacun puisse donner son point de vue et donc de pouvoir etre en accord pour chaque partie du projet. Nous pensons etre plutot bien organisé et ne pas etre en retard par rapport à ce qui est prévu
+
+ 
