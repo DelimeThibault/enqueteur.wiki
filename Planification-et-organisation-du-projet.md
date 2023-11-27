@@ -4,23 +4,34 @@ Nous avons décidé de fonctionner ensemble point par point afin que chacun puis
 
 # Planification
 
-Au niveau de la planification, nous travaillons ensemble point par point sur les différents évaluation du projet dans le tlca.
+Au niveau de la planification, nous travaillons ensemble point par point sur les différentes évaluation du projet dans le tlca.
 
-### Cahier des charges✅: 
+### ---S7---
+Cahier des charges✅: 
 Nous avons réalisé ensemble le cdc avec succès ce qui nous a permis de comprendre toutes les spécificités du projet et des fonctionnalités que nous allions devoir implémenter dans le code.
 
-### Implémentation et démo du MVP du projet✅:
-Nous avons réalisé le mvp permettant de créer une enquête, ajouter un suspect avec différentes informations et de lier une enquête avec un suspect. Nous avons par la suite rajouter la fonctionnalité de pouvoir enregistrer ces données dans un fichier afin de garder un historique des ajouts précédents et donc de ne plus repartir de 0 à chaque fois qu'on lance le script.
+### ---S8 et S9---
 
-### Analyse du projet - Diagrammes d'architecture et de classes✅: Pour réaliser le diagramme uml nous avons analysé
+Implémentation et démo du MVP du projet✅:<br>
+Nous avons réalisé le mvp permettant de créer une enquête, ajouter un suspect avec différentes informations et de lier une enquête avec un suspect. Nous avons par la suite rajouter la fonctionnalité de pouvoir enregistrer ces données dans un fichier afin de garder un historique des ajouts précédents et donc de ne plus repartir de 0 à chaque fois qu'on lance le script.<br>
 
-### Spécifications de méthodes et de classes
+Analyse du projet - Diagrammes d'architecture et de classes✅: <br>
+Pour réaliser le diagramme uml nous avons analysé
 
-### Projet : Incrément fonctionnel
+### ---S10---
 
-### Validation du projet avec des tests unitaires
+Spécifications de méthodes et de classes
 
-### Mise en production du projet
+### ---S11---
+### ---S12---
+### ---S13---
+
+
+Projet : Incrément fonctionnel
+
+Validation du projet avec des tests unitaires
+
+Mise en production du projet
 
 
  
