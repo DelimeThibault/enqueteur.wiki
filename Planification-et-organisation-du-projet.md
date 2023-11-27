@@ -10,7 +10,7 @@ Au niveau de la planification, nous travaillons semaine par semaine et  point pa
 Cahier des charges✅: 
 Nous avons réalisé ensemble le cdc avec succès ce qui nous a permis de comprendre toutes les spécificités du projet et des fonctionnalités que nous allions devoir implémenter dans le code.
 
-### ---S8 et S9---
+### ---S8---
 
 Implémentation et démo du MVP du projet✅:<br>
 Nous avons réalisé le mvp permettant de créer une enquête, ajouter un suspect avec différentes informations et de lier une enquête avec un suspect. Nous avons par la suite rajouter la fonctionnalité de pouvoir enregistrer ces données dans un fichier afin de garder un historique des ajouts précédents et donc de ne plus repartir de 0 à chaque fois qu'on lance le script.<br>
@@ -18,20 +18,28 @@ Nous avons réalisé le mvp permettant de créer une enquête, ajouter un suspec
 Analyse du projet - Diagrammes d'architecture et de classes✅: <br>
 Pour réaliser le diagramme uml nous avons analysé
 
+### ---S9---
+
+Avancement sur les autres cours /
+
 ### ---S10---
 
-Spécifications de méthodes et de classes
-
-### ---S11---
-### ---S12---
-### ---S13---
-
+Spécifications de méthodes et de classes: Nous sommes en train de finir le travail <br>
 
 Projet : Incrément fonctionnel
 
-Validation du projet avec des tests unitaires
+### ---S11---
 
-Mise en production du projet
+Projet : Incrément fonctionnel <br>
+
+Validation du projet avec des tests unitaires <br>
+
+### ---S12---
+Projet : Incrément fonctionnel <br>
+Validation du projet avec des tests unitaires <br>
+### ---S13---
+
+Mise en production du projet <br>
 
 
  
