@@ -1,3 +1,7 @@
+# Organisation et Fonctionnement
+
+Nous avons décidé de fonctionner ensemble point par point afin que chacun puisse donner son point de vue et donc de pouvoir etre en accord pour chaque partie du projet. Nous pensons etre plutot bien organisé et ne pas etre en retard par rapport à ce qui est prévu. Notre groupe fonctionne par des appels chaque semaine sur Discord. Nous faisons le point pour savoir à quels états d'avancements. Ces appels permettent également à chacun de poser les différentes questions et nous essayons de les résoudre tous ensemble.
+
 # Planification
 
 ### Cahier des charges✅: 
@@ -6,7 +10,7 @@ Nous avons réalisé ensemble le cdc avec succès ce qui nous a permis de compre
 ### Implémentation et démo du MVP du projet✅:
 Nous avons réalisé le mvp permettant de créer une enquête, ajouter un suspect avec différentes informations et de lier une enquête avec un suspect. Nous avons par la suite rajouter la fonctionnalité de pouvoir enregistrer ces données dans un fichier afin de garder un historique des ajouts précédents et donc de ne plus repartir de 0 à chaque fois qu'on lance le script.
 
-### Analyse du projet - Diagrammes d'architecture et de classes✅:
+### Analyse du projet - Diagrammes d'architecture et de classes✅: Pour réaliser le diagramme uml nous avons analysé
 
 ### Spécifications de méthodes et de classes
 
@@ -16,8 +20,5 @@ Nous avons réalisé le mvp permettant de créer une enquête, ajouter un suspec
 
 ### Mise en production du projet
 
-# Organisation et Fonctionnement
-
-Nous avons décidé de fonctionner ensemble point par point afin que chacun puisse donner son point de vue et donc de pouvoir etre en accord pour chaque partie du projet. Nous pensons etre plutot bien organisé et ne pas etre en retard par rapport à ce qui est prévu
 
  
