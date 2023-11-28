@@ -20,7 +20,7 @@ Pour réaliser le diagramme uml nous avons regardé notre cahier des charges et 
 
 ### ---S9---
 
-Avancement sur les autres cours /
+* Vacances/Avancement sur les autres cours😬
 
 ### ---S10---
 
