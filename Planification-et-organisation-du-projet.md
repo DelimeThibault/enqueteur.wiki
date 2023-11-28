@@ -44,7 +44,7 @@ Nous finaliserons l'interface graphique si tout n'est pas encore fait et corrige
 Nous allons ensuite valider le projet en prévoyant différents tests unitaires
 ### ---S13---
 
-* Mise en production du projet <br>
+* Correction des derniers éventuels problèmes mais nous aimerions avoir fini toutes les taches ci-dessus afin de pouvoir seulement se concentrer sur la correction des problèmes.
 
 
  
