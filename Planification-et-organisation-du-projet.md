@@ -1,6 +1,6 @@
 # Organisation et Fonctionnement
 
-Nous avons décidé de fonctionner ensemble point par point afin que chacun puisse donner son point de vue et donc de pouvoir être en accord pour chaque partie du projet. Nous pensons être plutôt bien organisé et ne pas être en retard par rapport à ce qui est prévu. Notre groupe fonctionne par des appels chaque semaine sur Discord. Nous faisons le point pour savoir ou nous en sommes. Ces appels permettent également à chacun de poser différentes questions et nous essayons de les résoudre tous ensemble et comme nous sommes souvent disponible et assez flexible pour être tous là au même moment cela nous permet d'avancer plus rapidement
+Nous avons décidé de fonctionner ensemble point par point afin que chacun puisse donner son point de vue et donc de pouvoir être en accord pour chaque partie du projet. Nous pensons être plutôt bien organisé et ne pas être en retard par rapport à ce qui est prévu. Notre groupe fonctionne par des appels chaque semaine sur Discord ou nous planifions et réalisons ensemble les différentes taches à effectuer. Nous faisons aussi le point pour savoir ou nous en sommes. Ces appels permettent également à chacun de poser différentes questions et nous essayons de les résoudre tous ensemble et comme nous sommes souvent disponible et assez flexible pour être tous là au même moment cela nous permet d'avancer plus rapidement. Nous pensons avoir une bonne complémentarité.
 
 # Planification
 
@@ -28,23 +28,23 @@ Pour réaliser le diagramme UML nous avons regardé notre cahier des charges et 
 Nous devons encore créer les classes qui n'ont pas encore été ajouté dans le MVP ainsi que leurs PRE/POST en se basant sur notre diagramme de UML. Nous prévoyons de finaliser le travail et de le présenter ce jeudi.
 
 * Projet : Incrément fonctionnel🔜: <br>
-Après avoir ajouté toutes les classes, la priorité sera de créer l'interface graphique et d'intégrer à celle-ci les fonctionnalités déjà présente dans le MVP étant le fait de pouvoir ajouter un suspect et une enquête et de lier un suspect à une enquête directement sur cette interface.
+Après avoir ajouté toutes les classes, la priorité sera de créer l'interface graphique et d'intégrer à celle-ci les fonctionnalités déjà présente dans le MVP étant le fait de pouvoir ajouter un suspect et une enquête et de lier un suspect à une enquête directement sur cette interface. Cette semaine nous nous concentrerons surtout sur la réalisation de l'interface graphique de base.
 
 ### ---S11---
 
 * Projet : Incrément fonctionnel 🔜<br>
-Si l'interface graphique n'est pas encore terminé nous travaillerons encore dessus pour la terminer et ensuite nous travaillerons sur l'ajout d'une frise chronologique des événements.
+Si l'interface graphique n'est pas encore terminé nous travaillerons encore dessus pour la terminer et ensuite nous veillerons à ajouter toutes les fonctionnalités nécessaire au bon fonctionnement de celle-ci. Si tout cela est terminé nous commencerons l'ajout d'une frise chronologique des événements.
 
 
 ### ---S12---
 * Projet : Incrément fonctionnel 🔜 <br>
-Nous finaliserons l'interface graphique si tout n'est pas encore fait et corrigerons les éventuels bugs ou problèmes. Celle-ci doit être impérativement terminer cette semaine-ci.
+Nous finaliserons l'interface graphique si tout n'est pas encore fait et corrigerons les éventuels bugs ou problèmes. Celle-ci doit être impérativement terminer cette semaine-ci ainsi que l'implémentation de la frise.
 
 * Validation du projet avec des tests unitaires 🔜: <br>
-Nous allons ensuite valider le projet en prévoyant différents tests unitaires
+Nous allons ensuite valider le projet en prévoyant différents tests unitaires afin de limiter au maximum les différents problèmes qui pourraient survenir.
 ### ---S13---
 
-* Correction des derniers éventuels problèmes mais nous aimerions avoir fini toutes les taches ci-dessus afin de pouvoir seulement se concentrer sur la correction des problèmes.
+* Correction des derniers éventuels problèmes mais nous aimerions avoir fini toutes les taches ci-dessus afin de pouvoir seulement se concentrer sur la correction des problèmes lors de cette dernière semaine.
 
 
  
