@@ -4,7 +4,7 @@ Nous avons décidé de fonctionner ensemble point par point afin que chacun puis
 
 # Planification
 
-Au niveau de la planification, nous travaillons semaine par semaine sur les différentes évaluation du projet dans le TLCA. Nous avons décidé de procédé de cette manière pour ne pas se disperser et de pouvoir travailler tous ensemble sur chaque étape.
+Au niveau de la planification, nous travaillons semaine par semaine sur les différentes évaluation du projet dans le TLCA. Nous avons décidé de procéder de cette manière pour ne pas se disperser et de pouvoir travailler tous ensemble sur chaque étape.
 
 ### ---S7---
 * Cahier des charges✅: 
