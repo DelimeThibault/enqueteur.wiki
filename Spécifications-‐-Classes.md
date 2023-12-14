@@ -1,5 +1,8 @@
 ## Qui a fait quoi ?
 Thibault a spécifié : 
+classe Enquete: 
+- localiserLieuxPreuves
+- localiserAdresseSuspects
 
 classe FriseChronologique :
 - __init__
@@ -7,11 +10,14 @@ classe FriseChronologique :
 
 classe Personne : 
 - __init__
-- modifierPersonne
-- supprimerPersonne
+
+classe Preuve:
+- supprimerPreuve
 
 classe Enqueteur: 
 - __init__
+- toDict
+- assignerEnquete
 - modifierEnqueteur
 - supprimerEnqueteur
 
@@ -22,7 +28,10 @@ classe Enquete :
 - associerSuspect
 - modifierInformations
 - supprimerInformations
-- enqueteResolue
+
+classe Preuve:
+- modifierPreuve
+- supprimerPreuve
 
 classe Suspect : 
 - casierJudiciaire
@@ -34,10 +43,12 @@ classe Enquete :
 - __init__
 - elementsFrise
 - creerFriseChrono 
+- enqueteResolue
 
 classe Suspect : 
 - toDict
 - recidive
+- listeElementsIncriminants
 
 classe Preuve : 
 - __init__ 
