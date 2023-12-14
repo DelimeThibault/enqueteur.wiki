@@ -1,7 +1,7 @@
 ## Qui a fait quoi ?
 Thibault a spécifié : 
 
-classe Enquete: 
+classe [Enquete](https://github.com/DelimeThibault/enqueteur/blob/Classes/Classes/enquete.py): 
 - localiserLieuxPreuves
 - localiserAdresseSuspects
 
@@ -24,7 +24,7 @@ classe Enqueteur:
 
 Léon a spécifié :
  
-classe Enquete :
+classe [Enquete ](https://github.com/DelimeThibault/enqueteur/blob/Classes/Classes/enquete.py):
 - associerPreuve
 - associerSuspect
 - modifierInformations
@@ -40,7 +40,7 @@ classe Suspect :
 
 Lilian a spécifié : 
  
-classe Enquete :
+classe [Enquete ](https://github.com/DelimeThibault/enqueteur/blob/Classes/Classes/enquete.py):
 - __init__
 - elementsFrise
 - creerFriseChrono 
