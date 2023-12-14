@@ -5,17 +5,17 @@ classe [Enquete](https://github.com/DelimeThibault/enqueteur/blob/Classes/Classe
 - localiserLieuxPreuves
 - localiserAdresseSuspects
 
-classe FriseChronologique :
+classe [FriseChronologique ](https://github.com/DelimeThibault/enqueteur/blob/Classes/Classes/FriseChronologiqueApp.py):
 - __init__
 - build
 
-classe Personne : 
+classe [Personne ](https://github.com/DelimeThibault/enqueteur/blob/Classes/Classes/personne.py): 
 - __init__
 
-classe Preuve:
+classe [Preuve](https://github.com/DelimeThibault/enqueteur/blob/Classes/Classes/preuve.py):
 - supprimerPreuve
 
-classe Enqueteur: 
+classe [Enqueteur](https://github.com/DelimeThibault/enqueteur/blob/Classes/Classes/enqueteur.py): 
 - __init__
 - toDict
 - assignerEnquete
@@ -30,11 +30,11 @@ classe [Enquete ](https://github.com/DelimeThibault/enqueteur/blob/Classes/Class
 - modifierInformations
 - supprimerInformations
 
-classe Preuve:
+classe [Preuve](https://github.com/DelimeThibault/enqueteur/blob/Classes/Classes/preuve.py):
 - modifierPreuve
 - supprimerPreuve
 
-classe Suspect : 
+classe [Suspect ](https://github.com/DelimeThibault/enqueteur/blob/Classes/Classes/suspect.py): 
 - casierJudiciaire
 - __init__
 
@@ -46,12 +46,12 @@ classe [Enquete ](https://github.com/DelimeThibault/enqueteur/blob/Classes/Class
 - creerFriseChrono 
 - enqueteResolue
 
-classe Suspect : 
+classe [Suspect ](https://github.com/DelimeThibault/enqueteur/blob/Classes/Classes/suspect.py): 
 - toDict
 - recidive
 - listeElementsIncriminants
 
-classe Preuve : 
+classe [Preuve ](https://github.com/DelimeThibault/enqueteur/blob/Classes/Classes/preuve.py): 
 - __init__ 
 - toDict 
 
