@@ -58,5 +58,5 @@ classe [Preuve ](https://github.com/DelimeThibault/enqueteur/blob/Classes/Classe
 
 ## Vers le projet : 
 
-[ClassesSpécifications.py](https://github.com/DelimeThibault/enqueteur/blob/Classes/ClassesSp%C3%A9cifications.py)
-
+[[ClassesSpécifications.py](https://github.com/DelimeThibault/enqueteur/blob/Classes/ClassesSp%C3%A9cifications.py)
+](https://github.com/DelimeThibault/enqueteur/tree/Classes/Classes)
