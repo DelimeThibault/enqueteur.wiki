@@ -4,6 +4,10 @@ Thibault a spécifié :
 classe [Enquete](https://github.com/DelimeThibault/enqueteur/blob/Classes/Classes/enquete.py): 
 - localiserLieuxPreuves
 - localiserAdresseSuspects
+- __init__
+- elementsFrise
+- creerFriseChrono 
+- enqueteResolue
 
 classe [FriseChronologique ](https://github.com/DelimeThibault/enqueteur/blob/Classes/Classes/FriseChronologiqueApp.py):
 - __init__
@@ -12,48 +16,34 @@ classe [FriseChronologique ](https://github.com/DelimeThibault/enqueteur/blob/Cl
 classe [Personne ](https://github.com/DelimeThibault/enqueteur/blob/Classes/Classes/personne.py): 
 - __init__
 
-classe [Preuve](https://github.com/DelimeThibault/enqueteur/blob/Classes/Classes/preuve.py):
-- supprimerPreuve
-
 classe [Enqueteur](https://github.com/DelimeThibault/enqueteur/blob/Classes/Classes/enqueteur.py): 
 - __init__
 - toDict
 - assignerEnquete
-- modifierEnqueteur
-- supprimerEnqueteur
+
+classe [Preuve ](https://github.com/DelimeThibault/enqueteur/blob/Classes/Classes/preuve.py): 
+- __init__ 
+- toDict 
 
 Léon a spécifié :
  
 classe [Enquete ](https://github.com/DelimeThibault/enqueteur/blob/Classes/Classes/enquete.py):
 - associerPreuve
 - associerSuspect
-- modifierInformations
-- supprimerInformations
 
-classe [Preuve](https://github.com/DelimeThibault/enqueteur/blob/Classes/Classes/preuve.py):
-- modifierPreuve
-- supprimerPreuve
 
 classe [Suspect ](https://github.com/DelimeThibault/enqueteur/blob/Classes/Classes/suspect.py): 
 - casierJudiciaire
 - __init__
-
-Lilian a spécifié : 
- 
-classe [Enquete ](https://github.com/DelimeThibault/enqueteur/blob/Classes/Classes/enquete.py):
-- __init__
-- elementsFrise
-- creerFriseChrono 
-- enqueteResolue
-
-classe [Suspect ](https://github.com/DelimeThibault/enqueteur/blob/Classes/Classes/suspect.py): 
 - toDict
 - recidive
 - listeElementsIncriminants
 
-classe [Preuve ](https://github.com/DelimeThibault/enqueteur/blob/Classes/Classes/preuve.py): 
-- __init__ 
-- toDict 
+Lilian a spécifié : 
+ 
+- il a déjà validé la compétence lié tlca aux spécifications, il a donc aidé a la réflexion mais a laissé aux autres l'opportunité de rédiger les specs  
+
+
 
 
 ## Vers le projet : 
