@@ -9,9 +9,6 @@ classe [Enquete](https://github.com/DelimeThibault/enqueteur/blob/Classes/Classe
 - creerFriseChrono 
 - enqueteResolue
 
-classe [FriseChronologique ](https://github.com/DelimeThibault/enqueteur/blob/Classes/Classes/FriseChronologiqueApp.py):
-- __init__
-- build
 
 classe [Personne ](https://github.com/DelimeThibault/enqueteur/blob/Classes/Classes/personne.py): 
 - __init__
@@ -21,9 +18,7 @@ classe [Enqueteur](https://github.com/DelimeThibault/enqueteur/blob/Classes/Clas
 - toDict
 - assignerEnquete
 
-classe [Preuve ](https://github.com/DelimeThibault/enqueteur/blob/Classes/Classes/preuve.py): 
-- __init__ 
-- toDict 
+
 
 Léon a spécifié :
  
@@ -31,6 +26,9 @@ classe [Enquete ](https://github.com/DelimeThibault/enqueteur/blob/Classes/Class
 - associerPreuve
 - associerSuspect
 
+classe [FriseChronologique ](https://github.com/DelimeThibault/enqueteur/blob/Classes/Classes/FriseChronologiqueApp.py):
+- __init__
+- build
 
 classe [Suspect ](https://github.com/DelimeThibault/enqueteur/blob/Classes/Classes/suspect.py): 
 - casierJudiciaire
@@ -38,6 +36,10 @@ classe [Suspect ](https://github.com/DelimeThibault/enqueteur/blob/Classes/Class
 - toDict
 - recidive
 - listeElementsIncriminants
+
+classe [Preuve ](https://github.com/DelimeThibault/enqueteur/blob/Classes/Classes/preuve.py): 
+- __init__ 
+- toDict 
 
 Lilian a spécifié : 
  
