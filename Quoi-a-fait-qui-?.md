@@ -1,6 +1,7 @@
 Thibault a rédigé les tests de : 
 - Enquêteur
 - Enquete
+- Personne 
 
 Léon a rédigé les tests de : 
 - Preuve
