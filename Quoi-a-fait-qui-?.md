@@ -1,5 +1,6 @@
 Thibault a rédigé les tests de : 
 - Enquêteur
+- Enquete
 
 Léon a rédigé les tests de : 
 - Preuve
@@ -7,3 +8,4 @@ Léon a rédigé les tests de :
 
 Lilian a rédigé les tests de : 
 - Suspect
+- Enquete 
